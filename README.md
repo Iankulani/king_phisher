@@ -124,6 +124,6 @@ chmod +x install.sh
 docker build -t king-phisher .
 docker run -it --privileged -p 8080:8080 king-phisher
 ```
-# Star History
+# 🌠 Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=Iankulani/king_phisher&type=Date)](https://star-history.com/#Iankulani/king_phisher&Date)
